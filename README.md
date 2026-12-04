@@ -47,17 +47,25 @@ Both observations satisfying the combined conditions were identified in Plant 1.
 
 These observations warrant further investigation but do not independently establish equipment or sensor failure.
 
-## Installation
+## Adaptation to Other Industrial Systems
 
-Install the required Python dependencies:
+The current implementation is specifically designed around the structure and physical operating conditions of the 2019 Sønderborg district heating dataset.
 
-`pip install -r requirements.txt`
+Although the underlying analytical methodology is transferable, applying it to other industrial systems requires case-specific adaptation.
 
-Download the dataset according to the instructions in the `data` directory.
+This includes:
 
-## Execution
+- **Data structure:** Adjusting column selection, measurement variables, timestamps and data formatting to match the target dataset.
+- **Physical operating conditions:** Defining the physical relationships and operating constraints relevant to the system under investigation.
+- **Anomaly detection:** Establishing conditions and thresholds that distinguish expected system behaviour from potentially abnormal measurements.
+- **Operational context:** Accounting for operating modes, measurement uncertainty and system-specific characteristics.
+- **Reporting:** Adapting the generated report to the technical requirements of the investigation.
 
-`python dh_analysis.py`
+The project demonstrates a reusable computational methodology rather than a universal, ready-to-use industrial analysis tool.
+
+## Disclaimer
+
+This project is intended as a demonstration of technical capabilities and does not represent commissioned work for, or an official collaboration with, Sønderborg Fjernvarme.
 
 ## Technologies
 
